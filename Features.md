@@ -54,7 +54,18 @@
 
 ## Additional Features:
 * F25: Ability to save and load game progress on local device
-* F26: Weather Event upon rolling 12 modified resource yield
+* F26: Pause screen with variety of controls
+  * Save progress at current point
+  * Change language
+  * Different save slots
+  * Main menu
+  * Exit
+* F27: Ability to undo (go back a turn) and redo (go forward to a previously undone turn)
+* F28: Ability for players to take loans from the bank
+  * Any resource(s) combination up to total amount currently in hand or 3, whichever is fewer
+  * Number borrowed + 1 payback in 5 turns, player can go negative
+  * 1 loan per person at a time
+* F29: Weather Event upon rolling 12 modified resource yield
   * Can apply to the roller or all players
   * Can disable or double resource production
   * Applies to one resource type
