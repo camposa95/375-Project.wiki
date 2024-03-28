@@ -53,7 +53,7 @@
   * Occurs when a player reaches 10+ Victory Points
 
 ## Additional Features:
-* F25: Ability to save and load game progress
+* F25: Ability to save and load game progress on local device
 * F26: Weather Event upon rolling 12 modified resource yield
   * Can apply to the roller or all players
   * Can disable or double resource production
