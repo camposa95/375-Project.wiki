@@ -51,3 +51,12 @@
   * Two points for either Largest Army or Longest Road
 * F24: Detect the end of the game
   * Occurs when a player reaches 10+ Victory Points
+
+## Additional Features:
+* F25: Ability to save and load game progress
+* F26: Weather Event upon rolling 12 modified resource yield
+  * Can apply to the roller or all players
+  * Can disable or double resource production
+  * Applies to one resource type
+  * Wears off after 5 turns
+  * Players can have multiple events active at once but only one per resource type. 
