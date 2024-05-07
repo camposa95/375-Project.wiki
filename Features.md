@@ -57,17 +57,30 @@
 * F26: Pause screen with variety of controls
   * Save progress at current point
   * Change language
+  * Change images
   * Different save slots
   * Main menu
   * Exit
 * F27: Ability to undo (go back a turn) and redo (go forward to a previously undone turn)
 * F28: Ability for players to take loans from the bank
-  * Any resource(s) combination up to total amount currently in hand or 3, whichever is fewer
-  * Number borrowed + 1 payback in 5 turns, player can go negative
-  * 1 loan per person at a time
+  * Any resource(s) combination up to 3
+  * Number borrowed + 1 payback in 5 turns, if a player doesn't have enough resources the bank will claim them as they are acquired
+  * 1 loan per person at a time, and it must be paid off before a new one is taken out
 * F29: Weather Event upon rolling 12 modified resource yield
   * Can apply to the roller or all players
   * Can disable or double resource production
   * Applies to one resource type
   * Wears off after 5 turns
   * Players can have multiple events active at once but only one per resource type. 
+* F30: District Add-ons for settlements 
+  * One for each resource type, each have different material costs
+  * Gives a +3 bonus to one resource depending on which district built
+  * Only one district allowed per settlement, and once built it cannot be changed
+  * Can only build on settlements, but effects carry over to city when settlement is upgraded
+* F31: GUI image upload
+  * Can upload a folder of images that are used by the system for the various assets in the game
+  * Must follow naming convention specified in user guide
+  * User can upload new folders or select from already-uploaded ones
+  * User only uploads the images they want replaced, any images not found in folder use default assets
+  * The game saves which folder was selected for each slot and will reload the chosen assets automatically
+  * Can change the folder during the game on the pause screen
